@@ -1,6 +1,6 @@
 # Immich Compose App
 
-Immich in four rootless containers: a self-hosted photo and video library with a web UI, mobile backup, machine learning, PostgreSQL with VectorChord, and Valkey. Uploaded media, generated files and automatic database dumps persist in `DATA_ROOT/library`, the database in `DATA_ROOT/postgres`, caches in `DATA_ROOT/cache` and `DATA_ROOT/model-cache`, and Valkey data in `DATA_ROOT/redis` (`DATA_ROOT` defaults to `./data`). Built for ComposeDeck, published on loopback. Unofficial, no wrappers, no lock-in.
+Immich in four rootless containers: a self-hosted photo and video library with a web UI, mobile backup, machine learning, PostgreSQL with VectorChord, and Valkey. Data persists under `DATA_ROOT` (`./data` by default). Built for ComposeDeck, published on loopback. Unofficial, no wrappers, no lock-in.
 
 ## Access
 
